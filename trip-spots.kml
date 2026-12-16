@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>東京家庭旅行 2027/1/21 至 1/28 景點</name>
+<Folder><name>1/21（四）抵達</name>
+<Placemark><name>羽田機場第 3 航廈</name><description>抵達</description><Point><coordinates>139.7686,35.5444,0</coordinates></Point></Placemark>
+</Folder>
+<Folder><name>1/22（五）迪士尼</name>
+<Placemark><name>東京迪士尼樂園</name><description>整天</description><Point><coordinates>139.8804,35.6329,0</coordinates></Point></Placemark>
+<Placemark><name>東京迪士尼海洋（若改去海洋）</name><description>陸地或海洋尚未決定</description><Point><coordinates>139.8844109,35.6272587,0</coordinates></Point></Placemark>
+</Folder>
+<Folder><name>1/23（六）晴空塔</name>
+<Placemark><name>東京晴空塔</name><description>展望台</description><Point><coordinates>139.8107,35.7101,0</coordinates></Point></Placemark>
+<Placemark><name>墨田水族館</name><description>同在晴空塔城</description><Point><coordinates>139.8093338,35.7101011,0</coordinates></Point></Placemark>
+</Folder>
+<Folder><name>1/24（日）teamLab</name>
+<Placemark><name>teamLab Planets 豐洲</name><description>08:00 入場</description><Point><coordinates>139.7898,35.6491,0</coordinates></Point></Placemark>
+<Placemark><name>日本科學未來館 Miraikan（整修休館中，至 2027/4/22）</name><description>官方公告全館休館</description><Point><coordinates>139.7766,35.6197,0</coordinates></Point></Placemark>
+<Placemark><name>台場海濱公園</name><description>傍晚散步</description><Point><coordinates>139.774,35.6298,0</coordinates></Point></Placemark>
+</Folder>
+<Folder><name>1/25（一）滑雪</name>
+<Placemark><name>東京站</name><description>新幹線出發</description><Point><coordinates>139.7671,35.6812,0</coordinates></Point></Placemark>
+<Placemark><name>GALA 湯澤滑雪場</name><description>GIANT 課 09:00</description><Point><coordinates>138.8016,36.9496,0</coordinates></Point></Placemark>
+</Folder>
+<Folder><name>1/26（二）休息日</name>
+<Placemark><name>錦糸公園</name><description>附近公園</description><Point><coordinates>139.8164422,35.6990895,0</coordinates></Point></Placemark>
+<Placemark><name>猿江恩賜公園</name><description>附近公園</description><Point><coordinates>139.8192369,35.6907762,0</coordinates></Point></Placemark>
+</Folder>
+<Folder><name>1/27（三）緩衝日（候選）</name>
+<Placemark><name>KidZania 東京（候選，未定）</name><description>候選</description><Point><coordinates>139.7913488,35.6563097,0</coordinates></Point></Placemark>
+<Placemark><name>淺草忍者體驗（候選，未定）</name><description>候選，位置為概略</description><Point><coordinates>139.78829991083032,35.71400086859596,0</coordinates></Point></Placemark>
+</Folder>
+<Folder><name>1/28（四）回家</name>
+<Placemark><name>羽田機場第 3 航廈</name><description>BR189 10:25</description><Point><coordinates>139.7686,35.5444,0</coordinates></Point></Placemark>
+</Folder>
+</Document>
+</kml>
